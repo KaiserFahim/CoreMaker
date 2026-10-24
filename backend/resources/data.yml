@@ -1,0 +1,9 @@
+# Use fictional or authorized character names. Names are never harvested from players.
+names: [Ninjaman, AMIR, Astrea, Npro__, Fawaz]
+# Optional IPv4 pool. Empty uses bots.ip-prefix.
+ips: []
+# Add weighted points with /coremaker location add <name> <weight>.
+# With no points configured, bots use this world's spawn.
+locations: {}
+# Managed by the plugin; don't edit while the server is running.
+roster: []

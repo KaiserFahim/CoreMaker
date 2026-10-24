@@ -1,0 +1,20 @@
+# Local compiler output and dependency downloads
+/build/
+# Optional local server installations and private deployment settings
+/runtime/
+/local/
+/server/
+/servers/
+/plugins/
+/direct-config/
+*.log
+*.tmp
+*.class
+# Editor and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+__pycache__/
+# dist/ is deliberately tracked: it contains the two release jars.

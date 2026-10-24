@@ -1,0 +1,103 @@
+# CoreMaker 1.2.0 — Paper 26.2, Java 25. Edit and /coremaker reload.
+# No player transfers. Compatible with an existing Velocity + Limbo Fallback route.
+server-name: main
+network-id: my-network
+
+bots:
+  # Player registries + tab information, with no entity/body in the world. Restart to change.
+  list-only: true
+  max: 40
+  reserve-human-slots: 5
+  restore-roster-on-start: true
+  restore-interval-ticks: 20
+  save-interval-seconds: 60
+  allow-with-whitelist: false
+  allow-banned-names: false
+  invulnerable: true
+  collision: false
+  game-mode: SURVIVAL
+  skins: true
+  skin-cache-minutes: 30
+  port-min: 30000
+  port-max: 60000
+  # Ranges reserved for documentation: no real IP is contacted.
+  ip-prefix: '192.0.2.'
+  join-message: '&e%player% joined the game'
+  quit-message: '&e%player% left the game'
+  join-commands: []
+  quit-commands: []
+
+auto-join:
+  enabled: false
+  base: 5
+  percent-of-human-players: 50.0
+  min: 0
+  max: 20
+  interval-min-seconds: 10
+  interval-max-seconds: 30
+  lifetime-min-minutes: 30
+  lifetime-max-minutes: 120
+
+ping:
+  enabled: true
+  # MATCH_PLAYERS or CONFIGURED
+  mode: MATCH_PLAYERS
+  default: 70
+  min: 25
+  max: 180
+  max-step: 12
+  update-seconds: 5
+  increase-chance: 45
+  decrease-chance: 45
+  increase-step: 10
+  decrease-step: 10
+
+fluctuation:
+  enabled: false
+  timezone: Asia/Dhaka
+  windows:
+    evening:
+      days: [MONDAY, TUESDAY, WEDNESDAY, THURSDAY, FRIDAY, SATURDAY, SUNDAY]
+      start: '18:00'
+      end: '23:30'
+      base-bonus: 5
+      percent-bonus: 25.0
+
+behaviour:
+  # Small head turns. No pathfinding or movement addon required.
+  look-around: true
+  look-interval-seconds: 8
+  respawn-after-seconds: 3
+
+simple-chat:
+  enabled: false
+  join-chance: 15
+  greeting-chance: 15
+  greeting-max-bots: 2
+  idle-min-seconds: 90
+  idle-max-seconds: 240
+  cooldown-seconds: 300
+  delay-min-seconds: 2
+  delay-max-seconds: 7
+  typing-chars-per-second: 8
+  join-lines: ['hey', 'hello everyone']
+  greeting-new-lines: ['welcome %player%']
+  greeting-returning-lines: ['welcome back %player%']
+  idle-lines: ['anyone building something cool?', 'back to mining']
+
+bridge:
+  enabled: false
+  # DIRECT uses Main's existing Minecraft status port; no Redis or extra allocation.
+  # Existing Redis installs must explicitly set mode: REDIS when upgrading.
+  mode: DIRECT
+  shared-secret: 'CHANGE_TO_A_PRIVATE_RANDOM_SECRET_AT_LEAST_32_CHARACTERS'
+  # DIRECT: same network-id and shared-secret. REDIS: same network-id and Redis URL.
+  # Credentials stay in this file. Never enter passwords in game commands.
+  redis-url: 'redis://127.0.0.1:6379/0'
+  publish-interval-seconds: 2
+  lease-seconds: 15
+  # Proxy keeps the final roster visible for this long during restart/limbo.
+  restart-grace-seconds: 180
+
+# Put your own address here to see human-only backend ping counts.
+real-count-for-ips: []

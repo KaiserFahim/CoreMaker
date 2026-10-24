@@ -1,0 +1,20 @@
+name: CoreMaker
+version: 1.2.0
+main: dev.coremaker.paper.CoreMaker
+api-version: '26.2'
+description: Configurable server-side player bots for Paper 26.2
+author: Kaiser-Fahim
+load: POSTWORLD
+commands:
+  coremaker:
+    description: CoreMaker administration
+    aliases: [cmaker, cm]
+    permission: coremaker.admin
+    usage: /coremaker help
+permissions:
+  coremaker.admin:
+    default: op
+    description: Manage CoreMaker bots and settings
+  coremaker.bot:
+    default: false
+    description: Assigned to CoreMaker server-side bots
