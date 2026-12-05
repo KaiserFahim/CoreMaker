@@ -1,0 +1,5 @@
+name: CoreMakerProbe
+version: 1.0
+main: dev.coremaker.test.CoreMakerProbe
+api-version: '26.2'
+depend: [CoreMaker]

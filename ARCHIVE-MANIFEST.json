@@ -1,0 +1,113 @@
+{
+  "name": "CoreMaker",
+  "repo": "CoreMaker",
+  "version": "1.2.0",
+  "live": true,
+  "artifact": "artifacts/CoreMaker-1.2.0.jar",
+  "sha256": "af6dbea8dce4fc286dcfd6505630b5655dbe79d5af6dc72397aba29ae49168db",
+  "source_root": "G:/BMS/Custom Plugins/CoreMaker/CoreMaker-1.2.0-Survival/source/CoreMaker",
+  "source_files": [
+    {
+      "class": "dev/coremaker/paper/AdminMenu",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\AdminMenu.java",
+      "sha256": "a189fe18e67337840a07ddc8c5988a98a784dbdd519f8329761e99621f1c8563",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\AdminMenu.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\AdminMenu.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/BotService",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\BotService.java",
+      "sha256": "8cc15e1d7df2b5d4fb3a76ebb282af0b1415ef730d599906bf71582052b0413b",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\BotService.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\BotService.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/CoreMaker",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\CoreMaker.java",
+      "sha256": "ca4723843e47058d4d28e58ff1b19fbf4446875461f4272b95865b5986390de2",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\CoreMaker.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\CoreMaker.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/DirectStatusBridge",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\DirectStatusBridge.java",
+      "sha256": "92f738c9339ec57528267404549b233b2251516d18e8177c451475ce4f8d2126",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\DirectStatusBridge.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\DirectStatusBridge.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/NetworkBridge",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\NetworkBridge.java",
+      "sha256": "ab21b0862a3cdab4cf28f470e640e2f1607bfc24aa5021a8b67481fd28087a1d",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\NetworkBridge.java",
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\NetworkBridge.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/PaperBot",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\PaperBot.java",
+      "sha256": "8856453552de29cd623a15e321536e41e6b39b6c65ce27e33580481c21862e2c",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\PaperBot.java",
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\PaperBot.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/RosterStore",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\RosterStore.java",
+      "sha256": "551797d551bfc457c2f8ffd1aac1b39c73e08be1b9590ce92a1aa1365be6d0ad",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\RosterStore.java",
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\RosterStore.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/Settings",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\Settings.java",
+      "sha256": "5642f061234f4ebce4af59443df9fe6ef682da11c36a289f2abd4935ebfec421",
+      "alternatives": [
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\Settings.java",
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\Settings.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/SimpleChat",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SimpleChat.java",
+      "sha256": "103e796bd1d0d97f903d38f28bd63b57eeb1ea5b655061a114515ac9fe07ae1c",
+      "alternatives": [
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SimpleChat.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SimpleChat.java"
+      ]
+    },
+    {
+      "class": "dev/coremaker/paper/SkinCache",
+      "source": "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SkinCache.java",
+      "sha256": "e7b6cbb2781af058a21a3e48212b842b5f7d730277a9bbe1b6dbfa5804ef181b",
+      "alternatives": [
+        "G:\\Github Repos\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SkinCache.java",
+        "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\source\\CoreMaker\\backend\\src\\dev\\coremaker\\paper\\SkinCache.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\rank_platform_20261130\\before\\CoreMaker-1.2.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\fisherman_access_20261126\\CoreMaker-1.2.0.jar",
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\main_spawn_20261103\\CoreMaker-1.2.0.jar",
+    "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\CoreMaker-1.2.0.jar",
+    "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0.jar",
+    "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0\\Main\\plugins\\CoreMaker-1.2.0.jar",
+    "G:\\BMS\\Custom Plugins\\CoreMaker\\CoreMaker-1.2.0-Survival\\Main\\plugins\\CoreMaker-1.2.0.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

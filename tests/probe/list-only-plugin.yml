@@ -1,0 +1,5 @@
+name: CoreMakerListOnlyProbe
+version: 1.0
+main: dev.coremaker.test.ListOnlyProbe
+api-version: '26.2'
+depend: [CoreMaker]
